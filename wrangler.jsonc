@@ -1,5 +1,5 @@
 {
-  "name": "MOSAIC-chat",
+  "name": "mosaic-chat",
   "compatibility_date": "2026-12-12",
   "assets": { "directory": "./public" }
 }
